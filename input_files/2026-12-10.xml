@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/salesforce/implementation</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/salesforce/consulting</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -74,13 +74,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/salesforce/customization</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/salesforce/app-development</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -92,19 +92,19 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/salesforce/integration</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/salesforce/managed</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/salesforce/support</loc>
-    <lastmod>2026-09-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -122,19 +122,19 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/salesforce/sales-cloud</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/salesforce/service-cloud</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/salesforce/marketing-cloud</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -656,7 +656,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/salesforce/demo</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -848,13 +848,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/salesforce/demo/customer-profile</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/salesforce/demo/marketing-campaign</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -884,13 +884,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/salesforce/demo/lead-management</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/salesforce/demo/opportunity-management</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2546,7 +2546,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/artificial-intelligence/how-to-develop-ai-software</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4376,7 +4376,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/automation</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4394,13 +4394,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/underwriting-automation</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/claim-management-automation</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4424,7 +4424,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/policy-administration-system</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4436,7 +4436,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/portal</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4490,7 +4490,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/app-development</loc>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4544,13 +4544,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/predictive-analytics</loc>
-    <lastmod>2026-08-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/software-development</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4598,7 +4598,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/investor-portal-software</loc>
-    <lastmod>2026-08-27</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4820,7 +4820,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/artificial-intelligence/underwriting</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4856,7 +4856,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/artificial-intelligence/claims</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4898,7 +4898,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/how-to-build-investment-platform</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5204,13 +5204,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/mobile/mental-health-apps</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/mobile/doctor-appointment-apps</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5222,13 +5222,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/mobile/hospital-apps</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/mobile/patient-apps</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5246,13 +5246,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/mobile/wellness-apps</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/mobile/patient-apps/rehabilitation</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5276,7 +5276,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/hipaa-compliance</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5300,13 +5300,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/analytics</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/data-warehouse</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5336,7 +5336,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/ehr/artificial-intelligence</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5378,7 +5378,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/medical-devices/remote-cardiac-monitoring</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5396,25 +5396,25 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/medical-devices/samd</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/medical-devices/remote-patient-monitoring</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/home-health-software</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/crm</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5426,19 +5426,19 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/image-analysis-software</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/hospital-inventory-management-software</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/hr-software</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5450,7 +5450,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/telemedicine/pediatric</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5462,7 +5462,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/telemedicine/physical-therapy</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5474,13 +5474,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/telemedicine/neurology</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/telemedicine/acute</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5492,19 +5492,19 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/telemedicine/primary-care</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/telemedicine/rural-areas</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/telemedicine/stroke</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5522,7 +5522,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/virtual-hospital</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5546,13 +5546,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/digital-therapeutics-software</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/chronic-disease-management-software</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5564,37 +5564,37 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/patient-portals</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/hospital-asset-tracking-software</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/iot</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/iot/rfid-in-hospitals</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/speech-recognition</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/chatbots</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5738,7 +5738,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/mobile/doctor-on-demand-apps</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5810,7 +5810,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/workers-compensation-insurance-software</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5828,7 +5828,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/business-intelligence</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5918,7 +5918,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/artificial-intelligence-medical-diagnosis</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5942,7 +5942,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/parametric-insurance-software</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5960,19 +5960,19 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/life-insurance-software</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/flood-insurance-software</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/general-liability-insurance-software</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6008,7 +6008,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/commercial-property-insurance-software</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6050,7 +6050,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/analytics</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6068,7 +6068,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/auto-insurance-software</loc>
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6122,7 +6122,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/mobile/meditation-apps</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6248,7 +6248,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/analytics</loc>
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6272,7 +6272,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/mobile/diet-nutrition-apps</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6302,13 +6302,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/actuarial-software</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/accounting-software</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6536,7 +6536,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/peer-to-peer-insurance-software</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6548,7 +6548,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/medical-devices/artificial-intelligence</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6596,7 +6596,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/artificial-intelligence</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6650,7 +6650,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/mobile/health-monitoring-apps</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6692,7 +6692,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/risk-management-software</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6716,7 +6716,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/fraud-detection</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6806,7 +6806,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/aviation-insurance-software</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6818,7 +6818,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/commercial-auto-insurance-software</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6890,7 +6890,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/engineering-insurance-software</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6908,7 +6908,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/energy-insurance-software</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6932,7 +6932,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/professional-liability-insurance-software</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7124,7 +7124,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/artificial-intelligence-records-management</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7142,7 +7142,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/commercial-insurance-software</loc>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7160,7 +7160,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/finance/fraud-detection</loc>
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7178,7 +7178,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/portfolio-management-software</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7208,7 +7208,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/who-we-serve/product-companies</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7406,13 +7406,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/laboratory-information-management-system</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/patient-portals/diagnostic-labs</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7436,19 +7436,19 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/artificial-intelligence-mental-health</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/laboratory-information-system</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/investor-reporting</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7472,13 +7472,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/picture-archiving-and-communication-system</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/robotic-process-automation</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7514,7 +7514,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/clinical-trials/cdms</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7526,7 +7526,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/radiology-information-system</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7538,13 +7538,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/large-language-models</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/accounting-software</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7580,7 +7580,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/employee-portals</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7592,13 +7592,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/medical-practice-management-software</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/care-coordination-software</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7616,7 +7616,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/blockchain</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7634,7 +7634,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/patient-scheduling-software</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7682,7 +7682,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/care-coordination-portal</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7748,13 +7748,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/health-information-exchange-portal</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/medical-diagnosis-software</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7766,7 +7766,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/clinical-decision-support-system</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7784,13 +7784,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/large-language-models</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/clinical-trials/remote-monitoring</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7832,7 +7832,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/about/how-we-work/security-management</loc>
-    <lastmod>2026-09-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7880,7 +7880,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/artificial-intelligence-long-term-care</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7892,19 +7892,19 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/revenue-cycle-management-software</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/robotic-process-automation</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/wander-management-system</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7934,7 +7934,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/medication-management-software</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7976,7 +7976,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/blockchain/asset-tokenization</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8030,7 +8030,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/investment-research-software</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8042,7 +8042,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/investment-management-software</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8102,7 +8102,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/software-product-development</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8120,7 +8120,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/about/interoperability</loc>
-    <lastmod>2026-08-27</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8156,13 +8156,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/real-estate-investment-management-software</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/ehr/oncology</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8174,7 +8174,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/ehr/radiology</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8210,13 +8210,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/performance-attribution-software</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/order-management-system</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8240,7 +8240,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/ehr/urgent-care</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8258,7 +8258,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/ehr/general-surgery</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8294,7 +8294,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/execution-management-system</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8582,7 +8582,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/transfer-agency-software</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8606,7 +8606,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/compliance-management-software</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8690,7 +8690,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/deal-management-software</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8750,25 +8750,25 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/artificial-intelligence-call-center-automation</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/artificial-intelligence-patient-communication</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/investment/client-lifecycle-management-software</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/artificial-intelligence/assistants</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8876,7 +8876,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/property-and-casualty-insurance-software</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8930,13 +8930,13 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/long-term-care-software-development</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.scnsoft.com/healthcare/artificial-intelligence/digital-pathology</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -9020,7 +9020,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/crm</loc>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -9032,7 +9032,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/artificial-intelligence</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -9086,7 +9086,7 @@
   </url>
   <url>
     <loc>https://www.scnsoft.com/insurance/agency-management-software</loc>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
